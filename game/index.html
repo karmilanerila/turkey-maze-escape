@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Turkey Maze Escape — a Thanksgiving stealth game</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #241608;
+    color: #fff3d6;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+  }
+  h1 {
+    margin: 0;
+    font-size: 22px;
+    letter-spacing: 1px;
+    color: #ffb02e;
+  }
+  p.hint {
+    margin: 0;
+    font-size: 13px;
+    opacity: 0.85;
+  }
+  canvas {
+    background: #2c1a0c;
+    border: 4px solid #6b4a2b;
+    border-radius: 8px;
+    box-shadow: 0 8px 40px rgba(0, 0, 0, 0.6);
+    max-width: 96vw;
+    height: auto;
+    cursor: pointer;
+  }
+</style>
+</head>
+<body>
+  <h1>🦃 TURKEY MAZE ESCAPE</h1>
+  <p class="hint">WASD / arrows to sneak &middot; Space tosses corn &middot; hide in hay &middot; reach the green forest gate</p>
+  <canvas id="game" width="840" height="644"></canvas>
+  <script type="module">
+    import { boot } from './src/main.js';
+    boot();
+  </script>
+</body>
+</html>
